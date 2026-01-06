@@ -6,5 +6,9 @@ use Illuminate\Database\Eloquent\Model;
 
 class OilCheck extends Model
 {
-    //
+    protected $fillable = [
+        'current_odometer',
+        'previous_change_date',
+        'previous_odometer',
+    ];
 }
